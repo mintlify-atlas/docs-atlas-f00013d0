@@ -1,0 +1,86 @@
+{
+  "projectType": "api-service",
+  "projectName": "Docker Static Maps API",
+  "projectDescription": "A lightweight REST API for generating static map images with markers, polygons, circles, polylines, and text, deployable via Docker.",
+  "theme": "sequoia",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Administration",
+            "pages": ["administration/installation", "administration/configuration"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["api-reference/overview", "api-reference/parameters"]
+          },
+          {
+            "group": "Basemaps",
+            "pages": ["api-reference/basemap"]
+          },
+          {
+            "group": "Map Features",
+            "pages": [
+              "api-reference/markers",
+              "api-reference/polylines",
+              "api-reference/polygons",
+              "api-reference/circles",
+              "api-reference/text",
+              "api-reference/border"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": ["api-reference/attribution", "api-reference/examples"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Generate static map images via REST API (GET and POST)",
+    "Support for markers, polylines, polygons, circles, and text overlays",
+    "Multiple basemap providers: OpenStreetMap, Esri, Stamen, Carto, and custom tile servers",
+    "Output formats: PNG, JPG, WebP, and PDF",
+    "Built-in tile and image caching with configurable TTL",
+    "Rate limiting per IP to protect against abuse",
+    "Optional API key authentication",
+    "Docker-ready with a lightweight container",
+    "Interactive playground UI at the root endpoint",
+    "Supports encoded polylines (Google Polyline format)"
+  ],
+  "publicApiSurface": [
+    "GET /api/staticmaps - Generate a static map image",
+    "POST /api/staticmaps - Generate a static map image via POST body",
+    "GET /health - Health check endpoint",
+    "GET / - Interactive map playground UI",
+    "Query param: center (required) - Map center as lon,lat",
+    "Query param: zoom (required) - Zoom level 1-18",
+    "Query param: width - Output image width in pixels (default: 800)",
+    "Query param: height - Output image height in pixels (default: 800)",
+    "Query param: format - Output format: png, jpg, webp, pdf",
+    "Query param: basemap - Tile layer preset (osm, satellite, hybrid, topo, etc.)",
+    "Query param: markers - Marker overlays with style and coordinates",
+    "Query param: polyline - Polyline overlays with style and coordinates",
+    "Query param: polygon - Polygon overlays with style and coordinates",
+    "Query param: circle - Circle overlays with style and coordinates",
+    "Query param: text - Text annotations with style and coordinates",
+    "Query param: border - Map border with color and width",
+    "Query param: tileUrl - Custom tile URL template",
+    "Query param: attribution - Custom attribution text"
+  ]
+}
